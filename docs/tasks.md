@@ -94,7 +94,7 @@ This document contains a prioritized list of tasks to improve the React Counter 
 
 ## Features and Enhancements
 
-25. [ ] Add more animation options:
+25. [x] Add more animation options:
     - Different animation patterns
     - Custom animation curves
     - Pause/resume functionality
@@ -117,7 +117,7 @@ This document contains a prioritized list of tasks to improve the React Counter 
     - RTL language support
     - More comprehensive locale handling
 
-30. [ ] Create additional counter variants:
+30. [x] Create additional counter variants:
     - Circular counter
     - Flip counter
     - Progress bar counter
