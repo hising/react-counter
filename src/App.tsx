@@ -9,7 +9,7 @@ function App() {
             <Counter start={43} end={17435} duration={2000} size="xs" color="blue" />
             <Counter start={0} end={1243} duration={2000} size="sm" color="green" />
             <Counter
-                start={666}
+                start={66}
                 end={1337}
                 duration={1000}
                 size="md"
