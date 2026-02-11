@@ -19,9 +19,9 @@ This document contains a prioritized list of tasks to improve the React Counter 
 
 ## Testing
 
-5. [ ] Set up Jest and React Testing Library
+5. [x] Set up Jest and React Testing Library
 
-6. [ ] Write unit tests for the Counter component:
+6. [x] Write unit tests for the Counter component:
    - Test rendering with different props
    - Test animations and transitions
    - Test formatting functions
